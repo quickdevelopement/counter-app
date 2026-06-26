@@ -17,3 +17,13 @@ By using this projec, you can counting Basice count. Like You increament 1+ and 
     npm install
     npm run dev
 ```
+
+## Techknlogy
+|SL No    | Package Name |
+|---------|--------------|
+|01       | React        |
+|02       | TailwindCSS  |
+|03       | Vite         |
+
+## App Image
+![Counter App](./src/assets/counter-app.PNG)
